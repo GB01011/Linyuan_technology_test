@@ -1,0 +1,2 @@
+# Linyuan_technology_test
+一个适合电商数据分析的智能AI
